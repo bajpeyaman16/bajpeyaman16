@@ -156,14 +156,6 @@ Now         Building projects, solving problems, looking for the next opportunit
  
 <img src="https://streak-stats.demolab.com/?user=bajpeyaman16&theme=tokyonight&hide_border=true&border_radius=12" alt="Streak"/>
  
-<br/><br/>
- 
-<img src="https://github-profile-trophy.vercel.app/?username=bajpeyaman16&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7" alt="Trophies"/>
- 
-<br/><br/>
- 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=bajpeyaman16&theme=tokyo-night&hide_border=true&area=true&radius=12" width="100%" alt="Activity graph"/>
- 
 </div>
  
 <!-- ============================ SNAKE ============================ -->
@@ -202,3 +194,4 @@ Now         Building projects, solving problems, looking for the next opportunit
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=140&section=footer&animation=twinkling" width="100%" alt="Footer"/>
  
 </div>
+ 
