@@ -1,51 +1,61 @@
-# Hi, I'm Aman Bajpey
+<div align="center">
+  <img src="assets/banner.svg" width="100%" alt="Aman Bajpey - Full Stack and Mobile Developer"/>
+  <br/>
+  <a href="https://amanbajpey.rf.gd/?i=1"><img src="https://img.shields.io/badge/Portfolio-7c4dff?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/aman-bajpey-199565351"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:bajpeyaman16@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <img src="https://img.shields.io/badge/Open%20to%20work-00c853?style=for-the-badge" alt="Open to work"/>
+</div>
  
-Full stack and mobile developer from Noida. I build web apps with PHP, MySQL and React, and mobile apps with Flutter and React Native.
+<br/>
  
-I did a 6-month paid Full Stack Developer internship where I worked on web and mobile apps end to end, from the database to the UI. Right now I'm doing my B.Tech in CSE and looking for a team where I can ship real products.
+<div align="center">
+  <img src="assets/terminal.svg" width="720" alt="Terminal intro"/>
+</div>
  
-[Portfolio](https://amanbajpey.rf.gd/?i=1) · [LinkedIn](https://www.linkedin.com/in/aman-bajpey-199565351) · [Email](mailto:bajpeyaman16@gmail.com)
+<img src="assets/divider.svg" width="100%" alt=""/>
  
----
+## About
  
-## Projects
+B.Tech CSE student from Noida. I build web apps with PHP, MySQL and React, and mobile apps with Flutter and React Native.
  
-**[Student Management System](https://github.com/bajpeyaman16)**
-Role-based portal for students and faculty. Secure login, full CRUD, and MySQL-backed records.
-`PHP` `MySQL` `JavaScript` `Bootstrap`
+I did a 6-month paid Full Stack Developer internship at Rishishwar Industry, working on web and mobile apps end to end, from database to UI. I like taking an idea and getting it onto a real screen, and I'm looking for a team that ships.
  
-**[Heritage Tourism App](https://github.com/bajpeyaman16/Heritage-Tourism-App)**
-Mobile app for exploring Indian heritage sites. Firebase auth, live location, interactive map, and personalized suggestions.
-`React Native` `Firebase` `JavaScript`
- 
-**[Voice-Controlled Music App](https://github.com/bajpeyaman16/Voice-Music-App)**
-Music player you can control by voice. It also has mood detection and biometric login.
-`Flutter` `Dart`
- 
----
+<img src="assets/divider.svg" width="100%" alt=""/>
  
 ## Skills
  
-| | |
-|---|---|
-| Languages | C, C++, JavaScript, PHP, Dart |
-| Web | HTML, CSS, Bootstrap, React |
-| Mobile | Flutter, React Native |
-| Database | MySQL, MongoDB, Firebase |
-| Tools | Git, GitHub, VS Code |
+<img src="assets/skills.svg" width="100%" alt="C, C++, JavaScript, PHP, Dart, HTML, CSS, React, React Native, Flutter, Bootstrap, MySQL, MongoDB, Firebase, Git, GitHub"/>
  
----
+<img src="assets/divider.svg" width="100%" alt=""/>
  
-## Experience and Education
+## Projects
  
-- **Full Stack Developer Intern**, Rishishwar Industry Pvt. Ltd. (Apr 2025 – Oct 2025)
-- **B.Tech CSE**, Shushila Devi Bansal College, Indore (2025 – 2028)
-- **Diploma in CSE**, Dr. B. R. Ambedkar Polytechnic, Gwalior (2022 – 2025)
+<div align="center">
+<table>
+<tr>
+<td><a href="https://github.com/bajpeyaman16"><img src="assets/project-sms.svg" width="290" alt="Student Management System"/></a></td>
+<td><a href="https://github.com/bajpeyaman16/Heritage-Tourism-App"><img src="assets/project-heritage.svg" width="290" alt="Heritage Tourism App"/></a></td>
+<td><a href="https://github.com/bajpeyaman16/Voice-Music-App"><img src="assets/project-music.svg" width="290" alt="Voice-Controlled Music App"/></a></td>
+</tr>
+</table>
+</div>
  
----
+<img src="assets/divider.svg" width="100%" alt=""/>
  
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=bajpeyaman16&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=bajpeyaman16&layout=compact&theme=tokyonight&hide_border=true)
+## Journey
  
-[CodeChef](https://www.codechef.com/users/bajpeyaman16) · [HackerRank](https://www.hackerrank.com/profile/bajpeyaman16)
+<img src="assets/journey.svg" width="100%" alt="Diploma in CSE 2022-25, Full Stack Intern Apr-Oct 2025, B.Tech CSE 2025-28, now building and open to work"/>
+ 
+<div align="center">
+ 
+<img src="https://github-readme-stats.vercel.app/api?username=bajpeyaman16&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="150" alt="GitHub stats"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bajpeyaman16&layout=compact&theme=tokyonight&hide_border=true" height="150" alt="Top languages"/>
+ 
+<sub>CodeChef: <a href="https://www.codechef.com/users/bajpeyaman16">bajpeyaman16</a> | HackerRank: <a href="https://www.hackerrank.com/profile/bajpeyaman16">bajpeyaman16</a></sub>
+ 
+<br/><br/>
+<a href="mailto:bajpeyaman16@gmail.com"><img src="assets/footer.svg" width="100%" alt="Let's build something great together"/></a>
+ 
+</div>
  
